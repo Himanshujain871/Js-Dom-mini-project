@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: helvetica;
+}
+html , body{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+button{
+    
+    padding: 30px 50px;
+    border-radius: 5px;
+    border: 4px solid rgb(179, 168, 168);
+    background-color: red;
+    font-size: 2rem;
+
+    color: rgb(247, 247, 247);
+    position: relative;
+    z-index: 9  ;
+}
+button:active{
+    scale: 0.9;
+}
+

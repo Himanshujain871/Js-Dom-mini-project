@@ -1,0 +1,48 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+
+}
+html,body{
+  height: 100%;
+  width: 100%;
+  
+}
+main{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 50px;
+  background-color: #080808;
+  color: white;
+}
+.heading{
+  font-size: 50px;
+  text-align: center;
+  color: rgb(216, 207, 207);
+  
+}
+.tname{
+  font-size: 100px;
+  padding: 40px 80px;
+  border: 2px solid white;
+  border-radius: 10px;
+  background-color: transparent;
+}
+button{
+  padding: 25px 40px;
+  border: 3px solid white;
+  background-color: rgb(222, 68, 68);
+  color: white;
+  font-size: 30px;
+  border-radius: 15px;
+  cursor: pointer;
+  
+}
+button:active{
+  transform: scale(0.98);
+}

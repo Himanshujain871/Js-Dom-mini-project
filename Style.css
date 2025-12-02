@@ -1,0 +1,123 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #b1b0b0;
+        }
+
+        .main {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        /* LEFT FIXED PANEL */
+        .left {
+            width: 40%;
+            background: #111;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 25px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+        }
+
+        .left img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .info {
+            margin-top: 20px;
+        }
+
+        .left h1 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .left p {
+            font-size: 15px;
+            color: #ccc;
+        }
+
+        /* RIGHT SIDE CONTENT */
+        .right {
+            width: 60%;
+            margin-left: 40%;
+            padding: 40px;
+            height: 100vh;
+            overflow-y: auto;
+
+            /* Hide scrollbar */
+            scrollbar-width: none;
+        }
+
+        .right::-webkit-scrollbar {
+            display: none; 
+        }
+
+        /* PROJECT CARD */
+        .project {
+            background: white;
+            padding: 18px;
+            margin-bottom: 12px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .level-title {
+            background: #222;
+            color: #ccc;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .project h3 {
+            margin: 0;
+            font-size: 25px;
+        }
+
+        .project a {
+            background: #111;
+            color: white;
+            padding: 20px 50px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: 0.3s;
+            font-size: 20px;
+        }
+
+        .project a:hover {
+            background: #444;
+        }
+
+        /* RESPONSIVE DESIGN */
+        @media (max-width: 900px) {
+            .left {
+                width: 100%;
+                height: auto;
+                position: relative;
+            }
+
+            .right {
+                width: 100%;
+                margin-left: 0;
+                height: auto;
+                padding: 20px;
+            }
+
+            .main {
+                flex-direction: column;
+            }
+        }
